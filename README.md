@@ -57,48 +57,48 @@ The model ranks every team using only results. Then the real selection rules are
 automatic spots, then the highest-ranked remaining teams.
 
 <!-- PREDICTION:START -->
-*Updated 2026-11-25 · ranking week 14 · champions are projected from current standings until title games are played.*
+*Updated 2026-11-29 · ranking week 14 · champions are projected from current standings until title games are played.*
 
 | Seed | Team | Conference | Record | Why they're in |
 |---:|---|---|---|---|
-| 1 | Utah | Big 12 | 11-0 | Big 12 champion |
-| 2 | Georgia | SEC | 10-1 | SEC champion |
-| 3 | Texas | SEC | 9-2 | at-large |
-| 4 | Miami | ACC | 10-1 | ACC champion |
-| 5 | Notre Dame | FBS Independents | 10-1 | Notre Dame (ranked top 12) |
-| 6 | Alabama | SEC | 9-2 | at-large |
-| 7 | Indiana | Big Ten | 9-2 | at-large |
-| 8 | Tennessee | SEC | 9-2 | at-large |
-| 9 | Wake Forest | ACC | 10-1 | at-large |
-| 10 | Oregon | Big Ten | 8-3 | at-large |
-| 11 | UCLA | Big Ten | 10-1 | Big Ten champion |
-| 12 | Boise State | Pac-12 | 9-2 | highest-ranked other champion |
+| 1 | Utah | Big 12 | 12-0 | Big 12 champion |
+| 2 | Georgia | SEC | 11-1 | SEC champion |
+| 3 | Texas | SEC | 10-2 | at-large |
+| 4 | Miami | ACC | 11-1 | ACC champion |
+| 5 | Notre Dame | FBS Independents | 11-1 | Notre Dame (ranked top 12) |
+| 6 | Wake Forest | ACC | 11-1 | at-large |
+| 7 | Indiana | Big Ten | 10-2 | Big Ten champion |
+| 8 | Tennessee | SEC | 10-2 | at-large |
+| 9 | Iowa | Big Ten | 10-2 | at-large |
+| 10 | Texas Tech | Big 12 | 11-1 | at-large |
+| 11 | BYU | Big 12 | 10-2 | at-large |
+| 12 | Boise State | Pac-12 | 10-2 | highest-ranked other champion |
 
 Seeds 1–4 get first-round byes. 2026 seeding is assumed to follow the ranking (see Limitations).
 
 **Why these 12?**
 
-- **Automatic spots** go to conference champions, no matter how they rank: Utah (Big 12 champion), Georgia (SEC champion), Miami (ACC champion), Notre Dame (ranked top 12), UCLA (Big Ten champion), Boise State (highest-ranked other champion). Until the conference title games are played, each "champion" here is just the current leader.
+- **Automatic spots** go to conference champions, no matter how they rank: Utah (Big 12 champion), Georgia (SEC champion), Miami (ACC champion), Notre Dame (ranked top 12), Indiana (Big Ten champion), Boise State (highest-ranked other champion). Until the conference title games are played, each "champion" here is just the current leader.
 - **The remaining spots** go to the highest-ranked teams (by the model) that aren't already in.
-- An automatic spot can beat a better-ranked team: Boise State (ranked 19th) is in on the champion rule alone, which takes a spot from an at-large team.
-- **The closest call:** **Oregon** (8-3) is the last team in; **Texas Tech** (10-1) is the first team out. Oregon has a harder schedule (12th vs 80th hardest) and more big wins (4 vs 1). Texas Tech has fewer losses (1 vs 3) and bigger typical winning margins.
+- An automatic spot can beat a better-ranked team: Boise State (ranked 23rd) is in on the champion rule alone, which takes a spot from an at-large team.
+- **The closest call:** **BYU** (10-2) is the last team in; **USC** (9-3) is the first team out. BYU has fewer losses (2 vs 3) and bigger typical winning margins. USC has a harder schedule (9th vs 40th hardest) and more big wins (3 vs 2).
 
 <details><summary>Each team's résumé</summary>
 
 | Seed | Team | Résumé |
 |---:|---|---|
-| 1 | Utah | 11-0, 57th-hardest schedule of 138, 2 big wins (best: Arizona) |
-| 2 | Georgia | 10-1, 22nd-hardest schedule of 138, 4 big wins (best: Alabama) |
-| 3 | Texas | 9-2, 2nd-hardest schedule of 138, 5 big wins (best: Ohio State) |
-| 4 | Miami | 10-1, 40th-hardest schedule of 138, 2 big wins (best: Wake Forest) |
-| 5 | Notre Dame | 10-1, 58th-hardest schedule of 138, 1 big win (best: Miami) |
-| 6 | Alabama | 9-2, 17th-hardest schedule of 138, 1 big win (best: LSU) |
-| 7 | Indiana | 9-2, 31st-hardest schedule of 138, 3 big wins (best: USC) |
-| 8 | Tennessee | 9-2, 19th-hardest schedule of 138, 2 big wins (best: Alabama) |
-| 9 | Wake Forest | 10-1, 83rd-hardest schedule of 138, 1 big win (best: Louisville) |
-| 10 | Oregon | 8-3, 12th-hardest schedule of 138, 4 big wins (best: Ohio State) |
-| 11 | UCLA | 10-1, 74th-hardest schedule of 138, 1 big win (best: Oregon) |
-| 12 | Boise State | 9-2, 71st-hardest schedule of 138, 0 big wins |
+| 1 | Utah | 12-0, 59th-hardest schedule of 138, 2 big wins (best: Arizona) |
+| 2 | Georgia | 11-1, 30th-hardest schedule of 138, 4 big wins (best: Alabama) |
+| 3 | Texas | 10-2, 3rd-hardest schedule of 138, 5 big wins (best: Ohio State) |
+| 4 | Miami | 11-1, 47th-hardest schedule of 138, 1 big win (best: Wake Forest) |
+| 5 | Notre Dame | 11-1, 62nd-hardest schedule of 138, 2 big wins (best: Miami) |
+| 6 | Wake Forest | 11-1, 76th-hardest schedule of 138, 1 big win (best: Louisville) |
+| 7 | Indiana | 10-2, 37th-hardest schedule of 138, 2 big wins (best: USC) |
+| 8 | Tennessee | 10-2, 25th-hardest schedule of 138, 2 big wins (best: Alabama) |
+| 9 | Iowa | 10-2, 41st-hardest schedule of 138, 3 big wins (best: Wisconsin) |
+| 10 | Texas Tech | 11-1, 74th-hardest schedule of 138, 1 big win (best: Arizona) |
+| 11 | BYU | 10-2, 40th-hardest schedule of 138, 2 big wins (best: Notre Dame) |
+| 12 | Boise State | 10-2, 81st-hardest schedule of 138, 0 big wins |
 
 *Big win = a win over a team in the top fifth of the sport by power rating.*
 </details>
@@ -113,37 +113,37 @@ last list and then adjusts for the weekend's results. **Each forecast is saved b
 publishes**, then scored once the real list comes out (see the git history for the timestamps).
 
 <!-- FORECAST:START -->
-**Forecast of the committee's week 14 list**, made 2026-11-25 from this week's results and the
+**Forecast of the committee's week 14 list**, made 2026-11-29 from this week's results and the
 committee's last list. It is saved before the list is released, then scored below.
 
 | Predicted rank | Team | Record | Committee's last rank |
 |---:|---|---|---:|
-| 1 | Utah | 11-0 | 2 |
-| 2 | Georgia | 10-1 | 1 |
-| 3 | Texas | 9-2 | 3 |
-| 4 | Notre Dame | 10-1 | 4 |
-| 5 | Miami | 10-1 | 7 |
-| 6 | Alabama | 9-2 | 6 |
-| 7 | Tennessee | 9-2 | 5 |
-| 8 | Wake Forest | 10-1 | 8 |
-| 9 | Indiana | 9-2 | 14 |
-| 10 | UCLA | 10-1 | 9 |
-| 11 | Texas Tech | 10-1 | 11 |
-| 12 | BYU | 9-2 | 10 |
-| 13 | Oregon | 8-3 | 12 |
-| 14 | Iowa | 9-2 | 13 |
-| 15 | USC | 8-3 | 15 |
+| 1 | Utah | 12-0 | 2 |
+| 2 | Georgia | 11-1 | 1 |
+| 3 | Texas | 10-2 | 3 |
+| 4 | Notre Dame | 11-1 | 4 |
+| 5 | Miami | 11-1 | 7 |
+| 6 | Tennessee | 10-2 | 5 |
+| 7 | Wake Forest | 11-1 | 8 |
+| 8 | Texas Tech | 11-1 | 11 |
+| 9 | Indiana | 10-2 | 14 |
+| 10 | Iowa | 10-2 | 13 |
+| 11 | BYU | 10-2 | 10 |
+| 12 | Alabama | 9-3 | 6 |
+| 13 | USC | 9-3 | 15 |
+| 14 | UCLA | 10-2 | 9 |
+| 15 | Oregon | 8-4 | 12 |
 
 **Why does the forecast look like this?**
 
-- The committee rarely changes its mind much, so the forecast starts from its last list. 11 of the top 12 are predicted to land within two spots of where the committee already had them (5 in the exact same spot).
+- The committee rarely changes its mind much, so the forecast starts from its last list. 8 of the top 12 are predicted to land within two spots of where the committee already had them (2 in the exact same spot).
 - Then it adjusts for this week's results. The biggest expected moves in the top 25:
-  - **Indiana** up 5 to 9 (was 14): lost 24-27 at #24 Washington.
-  - **Ohio State** up 4 to 17 (was 21): lost 28-31 at #25 Nebraska.
-  - **Ole Miss** up 4 to 18 (was 22): won 59-17 vs Wofford.
-  - **Arizona** down 3 to 19 (was 16): won 35-28 at Kansas State.
-  - **Houston** down 3 to 21 (was 18): won 34-31 at West Virginia.
-  - **Louisville** down 3 to 22 (was 19): won 42-10 vs Pittsburgh.
+  - **Kentucky** comes in at 24 (unranked last list): won 24-21 vs #19 Louisville.
+  - **Alabama** down 6 to 12 (was 6): lost 23-30 vs Auburn.
+  - **UCLA** down 5 to 14 (was 9): lost 10-45 vs #15 USC.
+  - **Indiana** up 5 to 9 (was 14): won 41-14 vs Purdue.
+  - **Ohio State** up 5 to 16 (was 21): won 45-0 vs Michigan.
+  - **Arizona** down 4 to 20 (was 16): won 42-21 vs Arizona State.
 
 **Scored forecasts** (top 12 correct out of 12):
 
@@ -165,46 +165,39 @@ counts how often each team makes it. The "if they win out" and "if they lose" co
 the final games matter.
 
 <!-- SIMULATION:START -->
-*500 simulations of the rest of the regular season and the conference title games, updated 2026-11-25.*
+*500 simulations of the rest of the regular season and the conference title games, updated 2026-11-29.*
 
 | Team | Record | Games left | Makes the field | If they win out | If they lose at least once | First-round bye | Wins conference |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Georgia | 10-1 | 1 | **100%** | 100% | – | 99% | 66% |
-| Texas | 9-2 | 1 | **100%** | 100% | 100% | 74% | 26% |
-| Notre Dame | 10-1 | 1 | **100%** | 100% | 100% | 2% | 0% |
-| Utah | 11-0 | 1 | **99%** | 100% | 71% | 74% | 57% |
-| Miami | 10-1 | 2 | **95%** | 100% | 90% | 65% | 49% |
-| Alabama | 9-2 | 1 | **93%** | 100% | 66% | 6% | 6% |
-| Tennessee | 9-2 | 1 | **87%** | 100% | 40% | 1% | 1% |
-| Indiana | 9-2 | 1 | **80%** | 82% | – | 49% | 67% |
-| Iowa | 9-2 | 1 | **76%** | 95% | 0% | 2% | 4% |
-| Wake Forest | 10-1 | 2 | **69%** | 100% | 49% | 25% | 51% |
-| Oregon | 8-3 | 1 | **58%** | 74% | 2% | 3% | 14% |
-| BYU | 9-2 | 1 | **52%** | 63% | 0% | 0% | 0% |
-| Boise State | 9-2 | 2 | **48%** | 51% | 32% | 0% | 49% |
-| Texas Tech | 10-1 | 1 | **46%** | 47% | 42% | 0% | 43% |
-| UCLA | 10-1 | 1 | **30%** | 49% | 0% | 0% | 15% |
-| USC | 8-3 | 1 | **16%** | 40% | 0% | 0% | 0% |
-| UTSA | 9-2 | 1 | **14%** | 21% | 6% | 0% | 26% |
-| New Mexico | 9-2 | 1 | **12%** | 18% | 0% | 0% | 57% |
-| Texas State | 7-4 | 1 | **12%** | 14% | 7% | 0% | 51% |
-| Air Force | 9-2 | 1 | **8%** | 25% | 0% | 0% | 17% |
-| James Madison | 8-3 | 1 | **3%** | 3% | 0% | 0% | 22% |
-| Liberty | 10-1 | 2 | **2%** | 2% | 0% | 0% | 81% |
+| Georgia | 11-1 | 1 | **100%** | 100% | 100% | 92% | 80% |
+| Utah | 12-0 | 1 | **100%** | 100% | 100% | 74% | 54% |
+| Miami | 11-1 | 1 | **100%** | 100% | 100% | 56% | 49% |
+| Texas | 10-2 | 1 | **100%** | 100% | 100% | 38% | 20% |
+| BYU | 10-2 | 0 | **100%** | – | – | 0% | 0% |
+| Notre Dame | 11-1 | 0 | **100%** | – | – | 0% | 0% |
+| Tennessee | 10-2 | 0 | **100%** | – | – | 0% | 0% |
+| USC | 9-3 | 0 | **100%** | – | – | 0% | 0% |
+| Indiana | 10-2 | 0 | **82%** | – | – | 53% | 62% |
+| Wake Forest | 11-1 | 1 | **70%** | 100% | 39% | 32% | 51% |
+| Texas Tech | 11-1 | 1 | **64%** | 100% | 35% | 21% | 46% |
+| Boise State | 10-2 | 1 | **53%** | 57% | 28% | 0% | 56% |
+| Iowa | 10-2 | 0 | **45%** | – | – | 34% | 38% |
+| Alabama | 9-3 | 0 | **39%** | – | – | 0% | 0% |
+| UTSA | 10-2 | 0 | **24%** | – | – | 0% | 46% |
+| Liberty | 11-1 | 1 | **16%** | 19% | 0% | 0% | 82% |
+| New Mexico | 10-2 | 0 | **5%** | – | – | 0% | 59% |
+| Texas State | 7-5 | 0 | **2%** | – | – | 0% | 44% |
 
 These capture game-to-game luck only; they assume the model's ranking is what the committee will do.
 In backtests they were accurate at the extremes and mildly overconfident in the middle (see below).
 
 **What do these odds depend on?**
 
-- **Nearly locked in (99%+):** Georgia, Texas, Notre Dame. Even a bad finish probably wouldn't cost them.
-- **Boise State** (9-2, 2 games left): 48% overall, **51% if they win out**, 32% if they lose at least once.
-- **BYU** (9-2, 1 game left): 52% overall, **63% if they win out**, 0% if they lose at least once.
-- **Texas Tech** (10-1, 1 game left): 46% overall, **47% if they win out**, 42% if they lose at least once.
-- **Oregon** (8-3, 1 game left): 58% overall, **74% if they win out**, 2% if they lose at least once.
-- **Wake Forest** (10-1, 2 games left): 69% overall, **100% if they win out**, 49% if they lose at least once.
-- **UCLA** (10-1, 1 game left): 30% overall, **49% if they win out**, 0% if they lose at least once.
-- **Long shots that could sneak in by winning their conference:** Liberty. Under the 2026 rules the best champion from outside the big four conferences gets an automatic spot.
+- **Nearly locked in (99%+):** Georgia, Utah, Miami, Texas, BYU, Notre Dame, Tennessee, USC. Even a bad finish probably wouldn't cost them.
+- **Boise State** (10-2, 1 game left): 53% overall, **57% if they win out**, 28% if they lose at least once.
+- **Texas Tech** (11-1, 1 game left): 64% overall, **100% if they win out**, 35% if they lose at least once.
+- **Wake Forest** (11-1, 1 game left): 70% overall, **100% if they win out**, 39% if they lose at least once.
+- **Long shots that could sneak in by winning their conference:** New Mexico, Texas State. Under the 2026 rules the best champion from outside the big four conferences gets an automatic spot.
 - Teams in the middle are the ones whose last games decide the field. Teams near 0% or 100% mostly won't move.
 <!-- SIMULATION:END -->
 
