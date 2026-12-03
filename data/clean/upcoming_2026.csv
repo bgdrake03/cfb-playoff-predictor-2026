@@ -1,11 +1,12 @@
 id,seasonType,week,startDate,homeTeam,awayTeam,neutralSite,conferenceGame,homeConference,awayConference,homeClassification,awayClassification
+401869535,regular,14,2026-12-04T23:00:00.000Z,Liberty,Jacksonville State,False,False,Conference USA,Conference USA,fbs,fbs
 401869546,regular,14,2026-12-05T00:00:00.000Z,Georgia Southern,Louisiana Tech,False,False,Sun Belt,Sun Belt,fbs,fbs
-401869535,regular,14,2026-12-05T00:00:00.000Z,Liberty,Jacksonville State,False,False,Conference USA,Conference USA,fbs,fbs
-401869542,regular,14,2026-12-05T01:00:00.000Z,Boise State,San Diego State,False,False,Pac-12,Pac-12,fbs,fbs
 401869533,regular,14,2026-12-05T01:00:00.000Z,Utah,Texas Tech,True,False,Big 12,Big 12,fbs,fbs
+401869542,regular,14,2026-12-05T01:00:00.000Z,Boise State,San Diego State,False,False,Pac-12,Pac-12,fbs,fbs
+401874049,regular,14,2026-12-05T02:00:00.000Z,New Mexico,North Dakota State,False,False,Mountain West,Mountain West,fbs,fbs
 401869536,regular,14,2026-12-05T17:00:00.000Z,Buffalo,Toledo,True,False,Mid-American,Mid-American,fbs,fbs
 401858318,regular,14,2026-12-05T17:00:00.000Z,Miami,Wake Forest,True,False,ACC,ACC,fbs,fbs
 401869545,regular,14,2026-12-05T21:00:00.000Z,Georgia,Texas,True,False,SEC,SEC,fbs,fbs
-401869534,regular,14,2026-12-06T01:00:00.000Z,UCLA,Indiana,True,False,Big Ten,Big Ten,fbs,fbs
 401869532,regular,14,2026-12-06T01:00:00.000Z,UTSA,North Texas,False,False,American Athletic,American Athletic,fbs,fbs
+401869534,regular,14,2026-12-06T01:00:00.000Z,Indiana,UCLA,True,False,Big Ten,Big Ten,fbs,fbs
 401862844,regular,15,2026-12-12T20:00:00.000Z,Army,Navy,True,True,American Athletic,American Athletic,fbs,fbs

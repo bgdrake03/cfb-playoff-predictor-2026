@@ -1,139 +1,139 @@
 team,conference,record,games_left,p_field,p_bye,avg_seed_if_in,p_conf_champion,elo,p_field_if_win_out,p_field_if_loses,n_sims
-Georgia,SEC,11-1,1,1.0,0.924,1.4,0.796,2303.0,1.0,1.0,500
-Utah,Big 12,12-0,1,1.0,0.738,3.3,0.542,1961.0,1.0,1.0,500
-Miami,ACC,11-1,1,1.0,0.564,5.2,0.494,2027.0,1.0,1.0,500
-Texas,SEC,10-2,1,1.0,0.378,4.9,0.204,2035.0,1.0,1.0,500
-BYU,Big 12,10-2,0,1.0,0.0,9.3,0.0,1813.0,,,500
-Notre Dame,FBS Independents,11-1,0,1.0,0.0,5.4,0.0,2153.0,,,500
-Tennessee,SEC,10-2,0,1.0,0.0,7.6,0.0,1944.0,,,500
-USC,Big Ten,9-3,0,1.0,0.0,10.3,0.0,1892.0,,,500
-Indiana,Big Ten,10-2,0,0.82,0.532,5.4,0.62,2082.0,,,500
-Wake Forest,ACC,11-1,1,0.704,0.32,4.9,0.506,2024.0,1.0,0.38589211618257263,500
-Texas Tech,Big 12,11-1,1,0.64,0.208,6.6,0.458,1900.0,1.0,0.35251798561151076,500
-Boise State,Pac-12,10-2,1,0.526,0.0,12.0,0.556,1712.0,0.5707547169811321,0.27631578947368424,500
-Iowa,Big Ten,10-2,0,0.45,0.336,4.8,0.38,1981.0,,,500
-Alabama,SEC,9-3,0,0.386,0.0,10.8,0.0,1951.0,,,500
-UTSA,American Athletic,10-2,0,0.238,0.0,12.0,0.458,1530.0,,,500
-Liberty,Conference USA,11-1,1,0.158,0.0,12.0,0.82,1852.0,0.18501170960187355,0.0,500
-New Mexico,Mountain West,10-2,0,0.048,0.0,12.0,0.588,1726.0,,,500
-Texas State,Pac-12,7-5,0,0.022,0.0,12.0,0.444,1675.0,,,500
-Jacksonville State,Conference USA,9-3,1,0.008,0.0,12.0,0.18,1504.0,0.0547945205479452,0.0,500
-Air Force,Mountain West,9-3,0,0.0,0.0,,0.0,1540.0,,,500
-Akron,Mid-American,2-10,0,0.0,0.0,,0.0,883.0,,,500
-App State,Sun Belt,7-5,0,0.0,0.0,,0.0,1246.0,,,500
-Arizona,Big 12,9-3,0,0.0,0.0,,0.0,1820.0,,,500
-Arizona State,Big 12,6-6,0,0.0,0.0,,0.0,1467.0,,,500
-Arkansas,SEC,4-8,0,0.0,0.0,,0.0,1492.0,,,500
-Arkansas State,Sun Belt,5-7,0,0.0,0.0,,0.0,1227.0,,,500
-Army,American Athletic,6-5,0,0.0,0.0,,0.0,1519.0,,,500
-Auburn,SEC,8-4,0,0.0,0.0,,0.0,1724.0,,,500
-Ball State,Mid-American,3-9,0,0.0,0.0,,0.0,1070.0,,,500
-Baylor,Big 12,6-6,0,0.0,0.0,,0.0,1640.0,,,500
-Boston College,ACC,5-7,0,0.0,0.0,,0.0,1319.0,,,500
-Bowling Green,Mid-American,3-9,0,0.0,0.0,,0.0,1198.0,,,500
-Buffalo,Mid-American,9-3,1,0.0,0.0,,0.37,1420.0,0.0,0.0,500
-California,ACC,4-8,0,0.0,0.0,,0.0,1213.0,,,500
-Central Michigan,Mid-American,6-6,0,0.0,0.0,,0.0,1290.0,,,500
-Charlotte,American Athletic,1-11,0,0.0,0.0,,0.0,1054.0,,,500
-Cincinnati,Big 12,6-6,0,0.0,0.0,,0.0,1376.0,,,500
+Georgia,SEC,11-1,1,1.0,0.97,1.3,0.786,2266.0,1.0,1.0,500
+Utah,Big 12,12-0,1,1.0,0.758,3.3,0.532,1936.0,1.0,1.0,500
+Miami,ACC,11-1,1,1.0,0.6,5.2,0.476,1999.0,1.0,1.0,500
+Texas,SEC,10-2,1,1.0,0.418,4.8,0.214,2017.0,1.0,1.0,500
+Notre Dame,FBS Independents,11-1,0,1.0,0.236,5.0,0.0,2109.0,,,500
+BYU,Big 12,10-2,0,1.0,0.0,9.3,0.0,1800.0,,,500
+Tennessee,SEC,10-2,0,1.0,0.0,7.7,0.0,1923.0,,,500
+USC,Big Ten,9-3,0,1.0,0.0,10.4,0.0,1885.0,,,500
+Wake Forest,ACC,11-1,1,0.744,0.306,5.1,0.524,2016.0,1.0,0.459915611814346,500
+Indiana,Big Ten,10-2,0,0.696,0.176,5.6,0.608,2052.0,,,500
+Texas Tech,Big 12,11-1,1,0.69,0.234,6.6,0.468,1890.0,1.0,0.4216417910447761,500
+Boise State,Pac-12,10-2,1,0.482,0.0,12.0,0.512,1676.0,0.5339578454332553,0.1780821917808219,500
+Iowa,Big Ten,10-2,0,0.436,0.302,4.6,0.392,1976.0,,,500
+Alabama,SEC,9-3,0,0.434,0.0,10.8,0.0,1942.0,,,500
+UTSA,American Athletic,10-2,0,0.244,0.0,12.0,0.45,1531.0,,,500
+New Mexico,Mountain West,10-2,1,0.166,0.0,12.0,0.61,1725.0,0.1791044776119403,0.1393939393939394,500
+North Dakota State,Mountain West,10-2,1,0.05,0.0,12.0,0.39,1601.0,0.15151515151515152,0.0,500
+Texas State,Pac-12,7-5,0,0.042,0.0,12.0,0.488,1668.0,,,500
+Liberty,Conference USA,11-1,1,0.014,0.0,12.0,0.806,1819.0,0.016203703703703703,0.0,500
+Jacksonville State,Conference USA,9-3,1,0.002,0.0,12.0,0.194,1497.0,0.014705882352941176,0.0,500
+Air Force,Mountain West,9-3,0,0.0,0.0,,0.0,1541.0,,,500
+Akron,Mid-American,2-10,0,0.0,0.0,,0.0,904.0,,,500
+App State,Sun Belt,7-5,0,0.0,0.0,,0.0,1247.0,,,500
+Arizona,Big 12,9-3,0,0.0,0.0,,0.0,1809.0,,,500
+Arizona State,Big 12,6-6,0,0.0,0.0,,0.0,1478.0,,,500
+Arkansas,SEC,4-8,0,0.0,0.0,,0.0,1512.0,,,500
+Arkansas State,Sun Belt,5-7,0,0.0,0.0,,0.0,1230.0,,,500
+Army,American Athletic,6-5,0,0.0,0.0,,0.0,1497.0,,,500
+Auburn,SEC,8-4,0,0.0,0.0,,0.0,1733.0,,,500
+Ball State,Mid-American,3-9,0,0.0,0.0,,0.0,1080.0,,,500
+Baylor,Big 12,6-6,0,0.0,0.0,,0.0,1643.0,,,500
+Boston College,ACC,5-7,0,0.0,0.0,,0.0,1347.0,,,500
+Bowling Green,Mid-American,3-9,0,0.0,0.0,,0.0,1196.0,,,500
+Buffalo,Mid-American,9-3,1,0.0,0.0,,0.338,1399.0,0.0,0.0,500
+California,ACC,4-8,0,0.0,0.0,,0.0,1244.0,,,500
+Central Michigan,Mid-American,6-6,0,0.0,0.0,,0.0,1280.0,,,500
+Charlotte,American Athletic,1-11,0,0.0,0.0,,0.0,1062.0,,,500
+Cincinnati,Big 12,6-6,0,0.0,0.0,,0.0,1389.0,,,500
 Clemson,ACC,8-4,0,0.0,0.0,,0.0,1560.0,,,500
-Coastal Carolina,Sun Belt,4-8,0,0.0,0.0,,0.0,1135.0,,,500
-Colorado,Big 12,5-7,0,0.0,0.0,,0.0,1360.0,,,500
-Colorado State,Pac-12,3-9,0,0.0,0.0,,0.0,972.0,,,500
-Delaware,Conference USA,6-6,0,0.0,0.0,,0.0,1377.0,,,500
-Duke,ACC,7-5,0,0.0,0.0,,0.0,1719.0,,,500
-East Carolina,American Athletic,7-5,0,0.0,0.0,,0.0,1361.0,,,500
+Coastal Carolina,Sun Belt,4-8,0,0.0,0.0,,0.0,1154.0,,,500
+Colorado,Big 12,5-7,0,0.0,0.0,,0.0,1375.0,,,500
+Colorado State,Pac-12,3-9,0,0.0,0.0,,0.0,1008.0,,,500
+Delaware,Conference USA,6-6,0,0.0,0.0,,0.0,1384.0,,,500
+Duke,ACC,7-5,0,0.0,0.0,,0.0,1727.0,,,500
+East Carolina,American Athletic,7-5,0,0.0,0.0,,0.0,1366.0,,,500
 Eastern Michigan,Mid-American,5-7,0,0.0,0.0,,0.0,1157.0,,,500
-Florida,SEC,8-4,0,0.0,0.0,,0.0,1651.0,,,500
-Florida Atlantic,American Athletic,8-4,0,0.0,0.0,,0.0,1511.0,,,500
-Florida International,Conference USA,5-7,0,0.0,0.0,,0.0,1315.0,,,500
-Florida State,ACC,5-7,0,0.0,0.0,,0.0,1485.0,,,500
+Florida,SEC,8-4,0,0.0,0.0,,0.0,1643.0,,,500
+Florida Atlantic,American Athletic,8-4,0,0.0,0.0,,0.0,1506.0,,,500
+Florida International,Conference USA,5-7,0,0.0,0.0,,0.0,1307.0,,,500
+Florida State,ACC,5-7,0,0.0,0.0,,0.0,1493.0,,,500
 Fresno State,Pac-12,6-6,0,0.0,0.0,,0.0,1522.0,,,500
-Georgia Southern,Sun Belt,8-4,1,0.0,0.0,,0.638,1714.0,0.0,0.0,500
-Georgia State,Sun Belt,5-7,0,0.0,0.0,,0.0,1339.0,,,500
-Georgia Tech,ACC,3-9,0,0.0,0.0,,0.0,1278.0,,,500
-Hawai'i,Mountain West,4-8,0,0.0,0.0,,0.0,1379.0,,,500
-Houston,Big 12,9-3,0,0.0,0.0,,0.0,1570.0,,,500
-Illinois,Big Ten,6-6,0,0.0,0.0,,0.0,1570.0,,,500
-Iowa State,Big 12,6-6,0,0.0,0.0,,0.0,1530.0,,,500
-James Madison,Sun Belt,9-3,0,0.0,0.0,,0.0,1824.0,,,500
-Kansas,Big 12,4-8,0,0.0,0.0,,0.0,1616.0,,,500
-Kansas State,Big 12,4-8,0,0.0,0.0,,0.0,1432.0,,,500
-Kennesaw State,Conference USA,6-6,0,0.0,0.0,,0.0,1340.0,,,500
+Georgia Southern,Sun Belt,8-4,1,0.0,0.0,,0.664,1723.0,0.0,0.0,500
+Georgia State,Sun Belt,5-7,0,0.0,0.0,,0.0,1343.0,,,500
+Georgia Tech,ACC,3-9,0,0.0,0.0,,0.0,1315.0,,,500
+Hawai'i,Mountain West,4-8,0,0.0,0.0,,0.0,1385.0,,,500
+Houston,Big 12,9-3,0,0.0,0.0,,0.0,1567.0,,,500
+Illinois,Big Ten,6-6,0,0.0,0.0,,0.0,1573.0,,,500
+Iowa State,Big 12,6-6,0,0.0,0.0,,0.0,1533.0,,,500
+James Madison,Sun Belt,9-3,0,0.0,0.0,,0.0,1805.0,,,500
+Kansas,Big 12,4-8,0,0.0,0.0,,0.0,1619.0,,,500
+Kansas State,Big 12,4-8,0,0.0,0.0,,0.0,1429.0,,,500
+Kennesaw State,Conference USA,6-6,0,0.0,0.0,,0.0,1335.0,,,500
 Kent State,Mid-American,3-9,0,0.0,0.0,,0.0,971.0,,,500
-Kentucky,SEC,8-4,0,0.0,0.0,,0.0,1569.0,,,500
-LSU,SEC,7-5,0,0.0,0.0,,0.0,1893.0,,,500
-Louisiana,Sun Belt,9-3,0,0.0,0.0,,0.0,1507.0,,,500
-Louisiana Tech,Sun Belt,9-3,1,0.0,0.0,,0.362,1558.0,0.0,0.0,500
-Louisville,ACC,8-4,0,0.0,0.0,,0.0,1808.0,,,500
-Marshall,Sun Belt,7-5,0,0.0,0.0,,0.0,1279.0,,,500
-Maryland,Big Ten,4-8,0,0.0,0.0,,0.0,1350.0,,,500
-Massachusetts,Mid-American,6-6,0,0.0,0.0,,0.0,1101.0,,,500
-Memphis,American Athletic,8-4,0,0.0,0.0,,0.0,1668.0,,,500
-Miami (OH),Mid-American,8-4,0,0.0,0.0,,0.0,1334.0,,,500
-Michigan,Big Ten,6-6,0,0.0,0.0,,0.0,1535.0,,,500
-Michigan State,Big Ten,4-8,0,0.0,0.0,,0.0,1436.0,,,500
-Middle Tennessee,Conference USA,7-5,0,0.0,0.0,,0.0,1204.0,,,500
-Minnesota,Big Ten,6-6,0,0.0,0.0,,0.0,1385.0,,,500
-Mississippi State,SEC,5-7,0,0.0,0.0,,0.0,1407.0,,,500
-Missouri,SEC,7-5,0,0.0,0.0,,0.0,1746.0,,,500
-Missouri State,Conference USA,4-8,0,0.0,0.0,,0.0,1207.0,,,500
-NC State,ACC,5-7,0,0.0,0.0,,0.0,1399.0,,,500
-Navy,American Athletic,5-6,0,0.0,0.0,,0.0,1493.0,,,500
-Nebraska,Big Ten,7-5,0,0.0,0.0,,0.0,1715.0,,,500
+Kentucky,SEC,8-4,0,0.0,0.0,,0.0,1563.0,,,500
+LSU,SEC,7-5,0,0.0,0.0,,0.0,1873.0,,,500
+Louisiana,Sun Belt,9-3,0,0.0,0.0,,0.0,1503.0,,,500
+Louisiana Tech,Sun Belt,9-3,1,0.0,0.0,,0.336,1549.0,0.0,0.0,500
+Louisville,ACC,8-4,0,0.0,0.0,,0.0,1814.0,,,500
+Marshall,Sun Belt,7-5,0,0.0,0.0,,0.0,1267.0,,,500
+Maryland,Big Ten,4-8,0,0.0,0.0,,0.0,1356.0,,,500
+Massachusetts,Mid-American,6-6,0,0.0,0.0,,0.0,1103.0,,,500
+Memphis,American Athletic,8-4,0,0.0,0.0,,0.0,1653.0,,,500
+Miami (OH),Mid-American,8-4,0,0.0,0.0,,0.0,1337.0,,,500
+Michigan,Big Ten,6-6,0,0.0,0.0,,0.0,1549.0,,,500
+Michigan State,Big Ten,4-8,0,0.0,0.0,,0.0,1431.0,,,500
+Middle Tennessee,Conference USA,7-5,0,0.0,0.0,,0.0,1208.0,,,500
+Minnesota,Big Ten,6-6,0,0.0,0.0,,0.0,1397.0,,,500
+Mississippi State,SEC,5-7,0,0.0,0.0,,0.0,1425.0,,,500
+Missouri,SEC,7-5,0,0.0,0.0,,0.0,1748.0,,,500
+Missouri State,Conference USA,4-8,0,0.0,0.0,,0.0,1240.0,,,500
+NC State,ACC,5-7,0,0.0,0.0,,0.0,1396.0,,,500
+Navy,American Athletic,5-6,0,0.0,0.0,,0.0,1485.0,,,500
+Nebraska,Big Ten,7-5,0,0.0,0.0,,0.0,1720.0,,,500
 Nevada,Mountain West,5-7,0,0.0,0.0,,0.0,1359.0,,,500
-New Mexico State,Conference USA,3-9,0,0.0,0.0,,0.0,1181.0,,,500
-North Carolina,ACC,6-6,0,0.0,0.0,,0.0,1567.0,,,500
-North Dakota State,Mountain West,10-2,0,0.0,0.0,,0.412,1613.0,,,500
-North Texas,American Athletic,8-4,0,0.0,0.0,,0.542,1619.0,,,500
-Northern Illinois,Mountain West,1-11,0,0.0,0.0,,0.0,1076.0,,,500
-Northwestern,Big Ten,7-5,0,0.0,0.0,,0.0,1746.0,,,500
-Ohio,Mid-American,8-4,0,0.0,0.0,,0.0,1346.0,,,500
-Ohio State,Big Ten,8-4,0,0.0,0.0,,0.0,2065.0,,,500
-Oklahoma,SEC,8-4,0,0.0,0.0,,0.0,1781.0,,,500
-Oklahoma State,Big 12,8-4,0,0.0,0.0,,0.0,1562.0,,,500
+New Mexico State,Conference USA,3-9,0,0.0,0.0,,0.0,1177.0,,,500
+North Carolina,ACC,6-6,0,0.0,0.0,,0.0,1570.0,,,500
+North Texas,American Athletic,8-4,0,0.0,0.0,,0.55,1615.0,,,500
+Northern Illinois,Mountain West,1-11,0,0.0,0.0,,0.0,1075.0,,,500
+Northwestern,Big Ten,7-5,0,0.0,0.0,,0.0,1743.0,,,500
+Ohio,Mid-American,8-4,0,0.0,0.0,,0.0,1353.0,,,500
+Ohio State,Big Ten,8-4,0,0.0,0.0,,0.0,2051.0,,,500
+Oklahoma,SEC,8-4,0,0.0,0.0,,0.0,1779.0,,,500
+Oklahoma State,Big 12,8-4,0,0.0,0.0,,0.0,1559.0,,,500
 Old Dominion,Sun Belt,3-9,0,0.0,0.0,,0.0,1163.0,,,500
-Ole Miss,SEC,8-4,0,0.0,0.0,,0.0,1894.0,,,500
-Oregon,Big Ten,8-4,0,0.0,0.0,,0.0,1928.0,,,500
+Ole Miss,SEC,8-4,0,0.0,0.0,,0.0,1876.0,,,500
+Oregon,Big Ten,8-4,0,0.0,0.0,,0.0,1921.0,,,500
 Oregon State,Pac-12,7-5,0,0.0,0.0,,0.0,1614.0,,,500
-Penn State,Big Ten,7-5,0,0.0,0.0,,0.0,1788.0,,,500
-Pittsburgh,ACC,6-6,0,0.0,0.0,,0.0,1460.0,,,500
-Purdue,Big Ten,3-9,0,0.0,0.0,,0.0,1321.0,,,500
-Rice,American Athletic,2-10,0,0.0,0.0,,0.0,1101.0,,,500
-Rutgers,Big Ten,3-9,0,0.0,0.0,,0.0,1330.0,,,500
-SMU,ACC,7-5,0,0.0,0.0,,0.0,1646.0,,,500
-Sacramento State,Mid-American,2-10,0,0.0,0.0,,0.0,1045.0,,,500
-Sam Houston,Conference USA,1-11,0,0.0,0.0,,0.0,1000.0,,,500
-San Diego State,Pac-12,6-6,1,0.0,0.0,,0.0,1340.0,0.0,0.0,500
-San José State,Mountain West,5-8,0,0.0,0.0,,0.0,1326.0,,,500
-South Alabama,Sun Belt,7-5,0,0.0,0.0,,0.0,1354.0,,,500
+Penn State,Big Ten,7-5,0,0.0,0.0,,0.0,1782.0,,,500
+Pittsburgh,ACC,6-6,0,0.0,0.0,,0.0,1429.0,,,500
+Purdue,Big Ten,3-9,0,0.0,0.0,,0.0,1351.0,,,500
+Rice,American Athletic,2-10,0,0.0,0.0,,0.0,1123.0,,,500
+Rutgers,Big Ten,3-9,0,0.0,0.0,,0.0,1335.0,,,500
+SMU,ACC,7-5,0,0.0,0.0,,0.0,1648.0,,,500
+Sacramento State,Mid-American,2-10,0,0.0,0.0,,0.0,1039.0,,,500
+Sam Houston,Conference USA,1-11,0,0.0,0.0,,0.0,1008.0,,,500
+San Diego State,Pac-12,6-6,1,0.0,0.0,,0.0,1342.0,0.0,0.0,500
+San José State,Mountain West,5-8,0,0.0,0.0,,0.0,1338.0,,,500
+South Alabama,Sun Belt,7-5,0,0.0,0.0,,0.0,1353.0,,,500
 South Carolina,SEC,6-6,0,0.0,0.0,,0.0,1623.0,,,500
-South Florida,American Athletic,7-5,0,0.0,0.0,,0.0,1541.0,,,500
+South Florida,American Athletic,7-5,0,0.0,0.0,,0.0,1535.0,,,500
 Southern Miss,Sun Belt,4-8,0,0.0,0.0,,0.0,1199.0,,,500
-Stanford,ACC,7-5,0,0.0,0.0,,0.0,1273.0,,,500
-Syracuse,ACC,5-7,0,0.0,0.0,,0.0,1274.0,,,500
-TCU,Big 12,5-7,0,0.0,0.0,,0.0,1565.0,,,500
-Temple,American Athletic,3-9,0,0.0,0.0,,0.0,1247.0,,,500
-Texas A&M,SEC,4-8,0,0.0,0.0,,0.0,1643.0,,,500
-Toledo,Mid-American,10-2,1,0.0,0.0,,0.63,1559.0,0.0,0.0,500
-Troy,Sun Belt,4-8,0,0.0,0.0,,0.0,1178.0,,,500
-Tulane,American Athletic,6-6,0,0.0,0.0,,0.0,1285.0,,,500
-Tulsa,American Athletic,7-5,0,0.0,0.0,,0.0,1532.0,,,500
-UAB,American Athletic,6-6,0,0.0,0.0,,0.0,1410.0,,,500
-UCF,Big 12,6-6,0,0.0,0.0,,0.0,1456.0,,,500
-UCLA,Big Ten,10-2,0,0.0,0.0,,0.0,1650.0,,,500
-UConn,FBS Independents,7-5,0,0.0,0.0,,0.0,1543.0,,,500
-UL Monroe,Sun Belt,2-10,0,0.0,0.0,,0.0,1025.0,,,500
+Stanford,ACC,7-5,0,0.0,0.0,,0.0,1271.0,,,500
+Syracuse,ACC,5-7,0,0.0,0.0,,0.0,1318.0,,,500
+TCU,Big 12,5-7,0,0.0,0.0,,0.0,1575.0,,,500
+Temple,American Athletic,3-9,0,0.0,0.0,,0.0,1262.0,,,500
+Texas A&M,SEC,4-8,0,0.0,0.0,,0.0,1661.0,,,500
+Toledo,Mid-American,10-2,1,0.0,0.0,,0.662,1552.0,0.0,0.0,500
+Troy,Sun Belt,4-8,0,0.0,0.0,,0.0,1175.0,,,500
+Tulane,American Athletic,6-6,0,0.0,0.0,,0.0,1291.0,,,500
+Tulsa,American Athletic,7-5,0,0.0,0.0,,0.0,1531.0,,,500
+UAB,American Athletic,6-6,0,0.0,0.0,,0.0,1414.0,,,500
+UCF,Big 12,6-6,0,0.0,0.0,,0.0,1441.0,,,500
+UCLA,Big Ten,10-2,0,0.0,0.0,,0.0,1657.0,,,500
+UConn,FBS Independents,7-5,0,0.0,0.0,,0.0,1535.0,,,500
+UL Monroe,Sun Belt,2-10,0,0.0,0.0,,0.0,1037.0,,,500
 UNLV,Mountain West,8-4,0,0.0,0.0,,0.0,1515.0,,,500
-UTEP,Mountain West,1-11,0,0.0,0.0,,0.0,935.0,,,500
-Utah State,Pac-12,5-7,0,0.0,0.0,,0.0,1376.0,,,500
-Vanderbilt,SEC,4-8,0,0.0,0.0,,0.0,1525.0,,,500
-Virginia,ACC,7-5,0,0.0,0.0,,0.0,1621.0,,,500
-Virginia Tech,ACC,6-6,0,0.0,0.0,,0.0,1361.0,,,500
-Washington,Big Ten,8-4,0,0.0,0.0,,0.0,1746.0,,,500
-Washington State,Pac-12,3-9,0,0.0,0.0,,0.0,1510.0,,,500
-West Virginia,Big 12,5-7,0,0.0,0.0,,0.0,1325.0,,,500
-Western Kentucky,Conference USA,4-8,0,0.0,0.0,,0.0,1237.0,,,500
-Western Michigan,Mid-American,8-4,0,0.0,0.0,,0.0,1472.0,,,500
-Wisconsin,Big Ten,8-4,0,0.0,0.0,,0.0,1757.0,,,500
-Wyoming,Mountain West,7-5,0,0.0,0.0,,0.0,1376.0,,,500
+UTEP,Mountain West,1-11,0,0.0,0.0,,0.0,936.0,,,500
+Utah State,Pac-12,5-7,0,0.0,0.0,,0.0,1383.0,,,500
+Vanderbilt,SEC,4-8,0,0.0,0.0,,0.0,1546.0,,,500
+Virginia,ACC,7-5,0,0.0,0.0,,0.0,1608.0,,,500
+Virginia Tech,ACC,6-6,0,0.0,0.0,,0.0,1374.0,,,500
+Washington,Big Ten,8-4,0,0.0,0.0,,0.0,1753.0,,,500
+Washington State,Pac-12,3-9,0,0.0,0.0,,0.0,1508.0,,,500
+West Virginia,Big 12,5-7,0,0.0,0.0,,0.0,1350.0,,,500
+Western Kentucky,Conference USA,4-8,0,0.0,0.0,,0.0,1242.0,,,500
+Western Michigan,Mid-American,8-4,0,0.0,0.0,,0.0,1469.0,,,500
+Wisconsin,Big Ten,8-4,0,0.0,0.0,,0.0,1745.0,,,500
+Wyoming,Mountain West,7-5,0,0.0,0.0,,0.0,1384.0,,,500

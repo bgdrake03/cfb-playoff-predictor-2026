@@ -19,3 +19,8 @@ ranking_week,method,top12_correct,top4_correct,seed_error,missed,wrongly_in
 13,ap_poll,11,3,1.0909090909090908,Oregon,Indiana
 13,elo_only,9,3,2.7777777777777777,UCLA; BYU; Texas Tech,Indiana; Ohio State; Iowa
 13,record_then_sos,11,2,3.272727272727273,Oregon,Liberty
+14,model_v1,12,3,1.5,,
+14,model_v2,12,3,1.3333333333333333,,
+14,ap_poll,12,3,0.8333333333333334,,
+14,elo_only,9,2,3.3333333333333335,BYU; Texas Tech; USC,Ohio State; Alabama; Oregon
+14,record_then_sos,11,2,2.272727272727273,USC,Liberty
